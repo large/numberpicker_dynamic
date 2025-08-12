@@ -148,9 +148,11 @@ class _NumberPickerDynamicState extends State<NumberPickerDynamic> {
                       fontWeight: FontWeight.bold,
                     ),
                 selectedItemPadding:
-                    widget.textPadding ?? EdgeInsets.all(widget.listItemExtent / 5),
+                    widget.textPadding ??
+                    EdgeInsets.all(widget.listItemExtent / 5),
                 unSelectedItemPadding:
-                    widget.textPadding ?? EdgeInsets.all(widget.listItemExtent / 5),
+                    widget.textPadding ??
+                    EdgeInsets.all(widget.listItemExtent / 5),
                 selectedItemDecoration: _getBoxDecoration(i),
                 unselectedItemDecoration: _getBoxDecoration(i),
                 initalValue: _indexToValue(i),

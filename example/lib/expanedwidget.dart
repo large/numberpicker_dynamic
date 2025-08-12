@@ -84,7 +84,8 @@ class _ExpandedNumberPickerState extends State<ExpandedNumberPicker> {
                 ),
               ),
               //Show icon to close the keyboard (for iOS users)
-              if(_focusNode.hasFocus /*&& Theme.of(context).platform == TargetPlatform.iOS*/)
+              if (_focusNode
+                  .hasFocus /*&& Theme.of(context).platform == TargetPlatform.iOS*/ )
                 IconButton.filledTonal(
                   onPressed: () {
                     FocusScope.of(context).unfocus();

@@ -1,6 +1,6 @@
 name: numberpicker_dynamic
-description: "Flexible number picker with decimal handling"
-version: 0.5.0
+description: "Number picker dynamic is a code lock inspired design to use for large numbers and decimals."
+version: 0.5.1
 homepage: "https://github.com/large/numberpicker_dynamic"
 
 environment:
@@ -14,7 +14,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

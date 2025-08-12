@@ -1,4 +1,3 @@
-
 import 'package:flutter/cupertino.dart';
 
 import 'package:flutter/material.dart';
@@ -95,14 +94,14 @@ class _SingleNumberPickerState extends State<SingleNumberPicker> {
   /// Initializes the state of the SingleNumberPicker widget.
   void initState() {
     //Reverse numbers if set (normal behaviour)
-    if(widget.reverse) {
+    if (widget.reverse) {
       values = values.reversed.toList();
     }
 
     //Find index based on value
     int startValue = widget.initalValue ?? 0;
     startValue = values.indexWhere((value) => value == startValue);
-    if(startValue == -1) startValue = 0; //indexWhere returns -1 not found
+    if (startValue == -1) startValue = 0; //indexWhere returns -1 not found
 
     // Initialize the selected index notifier with the initial selected index.
     _selectedIndexNotifier = ValueNotifier(startValue);
@@ -119,8 +118,7 @@ class _SingleNumberPickerState extends State<SingleNumberPicker> {
 
   ///
   /// Internal helper for triggering callback of value, position and decimal
-  void _triggerValueSelected()
-  {
+  void _triggerValueSelected() {
     widget.onValueSelected(
       NumberPickerPosition(
         value: values[_selectedIndexNotifier.value],
@@ -132,9 +130,8 @@ class _SingleNumberPickerState extends State<SingleNumberPicker> {
 
   ///
   /// Callback function when scrolling is started / stopped
-  void scrollStopped()
-  {
-    if(!_scrollController.position.isScrollingNotifier.value) {
+  void scrollStopped() {
+    if (!_scrollController.position.isScrollingNotifier.value) {
       _triggerValueSelected();
     }
   }
@@ -173,11 +170,9 @@ class _SingleNumberPickerState extends State<SingleNumberPicker> {
   /// This method is called when the widget is inserted into the tree.
   @override
   Widget build(BuildContext context) {
-
     // Center the picker horizontally and vertically
     return Center(
       child: ListWheelScrollView.useDelegate(
-
         // Set the scroll controller for the picker
         controller: _scrollController,
         // Set the physics for the scroll view
