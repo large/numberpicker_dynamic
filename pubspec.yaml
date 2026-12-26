@@ -5,11 +5,13 @@ homepage: "https://github.com/large/numberpicker_dynamic"
 
 environment:
   sdk: ^3.7.2
-  flutter: ">=1.17.0"
+  flutter: ">=3.47.0"
 
 dependencies:
+  cupertino_ui: ^1.1.8
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:

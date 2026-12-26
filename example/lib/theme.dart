@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Theme handler is used to switch between light and dark theme
 class ThemeHandler with ChangeNotifier {

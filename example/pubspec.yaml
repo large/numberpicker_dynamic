@@ -38,6 +38,7 @@ dependencies:
   #The numberpicker demonstrated
   numberpicker_dynamic:
     path: ../
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
